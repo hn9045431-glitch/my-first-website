@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Mohamed Hnach Store</title>
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:#f2f2f2;
+}
+
+header{
+background:#000;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+section{
+padding:20px;
+}
+
+h2{
+color:#222;
+border-bottom:3px solid #333;
+padding-bottom:5px;
+}
+
+.products{
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+}
+
+.product{
+background:white;
+width:220px;
+padding:10px;
+border-radius:8px;
+box-shadow:0 0 8px gray;
+}
+
+.product img{
+width:100%;
+height:150px;
+object-fit:cover;
+border-radius:6px;
+}
+
+button{
+width:100%;
+padding:10px;
+background:green;
+color:white;
+border:none;
+border-radius:5px;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:darkgreen;
+}
+
+footer{
+background:black;
+color:white;
+padding:15px;
+text-align:center;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Mohamed Hnach Online Store</h1>
+<p>Buy Food, Clothes, Computers, Watches, Shoes and Phones</p>
+</header>
+
+<script>
+function buyProduct(name){
+    window.open("https://wa.me/212624421294?text=Hello I want to buy: "+name);
+}
+</script>
+
+<!-- FOOD -->
+<section>
+<h2>Food Products</h2>
+<div class="products">
+
+<div class="product"><img src="https://images.unsplash.com/photo-1601924582975-7aa5b1b7f94c"><h3>Pizza</h3><button onclick="buyProduct('Pizza')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1550547660-d9450f859349"><h3>Burger</h3><button onclick="buyProduct('Burger')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1604908177522-432c6c8d7bdb"><h3>Chicken</h3><button onclick="buyProduct('Chicken')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445"><h3>Pancake</h3><button onclick="buyProduct('Pancake')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950"><h3>Rice</h3><button onclick="buyProduct('Rice')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1551218808-94e220e084d2"><h3>Salad</h3><button onclick="buyProduct('Salad')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38"><h3>Pizza Meat</h3><button onclick="buyProduct('Pizza Meat')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1618213839484-6e8f7a87b6d5"><h3>Fish</h3><button onclick="buyProduct('Fish')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1606787366850-de6330128bfc"><h3>Fries</h3><button onclick="buyProduct('Fries')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092"><h3>Soup</h3><button onclick="buyProduct('Soup')">Buy</button></div>
+
+</div>
+</section>
+
+<!-- CLOTHES -->
+<section>
+<h2>Clothes</h2>
+<div class="products">
+
+<div class="product"><img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab"><h3>T-Shirt</h3><button onclick="buyProduct('T-Shirt')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f"><h3>Jacket</h3><button onclick="buyProduct('Jacket')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1520975928311-7c9b8c6c1c1c"><h3>Jeans</h3><button onclick="buyProduct('Jeans')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1582719478250-06e3e4a2c9f1"><h3>Dress</h3><button onclick="buyProduct('Dress')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246"><h3>Shirt</h3><button onclick="buyProduct('Shirt')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1602810316630-18b88b02c3c1"><h3>Hat</h3><button onclick="buyProduct('Hat')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1592878904946-b3cd8ae243d0"><h3>Shorts</h3><button onclick="buyProduct('Shorts')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1600185365483-26d7d5c8b1b5"><h3>Sweater</h3><button onclick="buyProduct('Sweater')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1602810318383-e3866b3e5c6f"><h3>Coat</h3><button onclick="buyProduct('Coat')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1602810319008-2c8e6b8f3c8b"><h3>Socks</h3><button onclick="buyProduct('Socks')">Buy</button></div>
+
+</div>
+</section>
+
+<!-- COMPUTERS -->
+<section>
+<h2>Computers</h2>
+<div class="products">
+
+<div class="product"><img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8"><h3>Laptop HP</h3><button onclick="buyProduct('Laptop HP')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1527430253228-e93688616381"><h3>Laptop Dell</h3><button onclick="buyProduct('Laptop Dell')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f"><h3>PC Desktop</h3><button onclick="buyProduct('PC Desktop')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1527430253228-e93688616381"><h3>Gaming PC</h3><button onclick="buyProduct('Gaming PC')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"><h3>Keyboard</h3><button onclick="buyProduct('Keyboard')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1587202372775-989b5a9b4c1c"><h3>Mouse</h3><button onclick="buyProduct('Mouse')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f"><h3>Monitor</h3><button onclick="buyProduct('Monitor')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1606813908831-1d5c1e8b2e1d"><h3>Printer</h3><button onclick="buyProduct('Printer')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c"><h3>Tablet</h3><button onclick="buyProduct('Tablet')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"><h3>MacBook</h3><button onclick="buyProduct('MacBook')">Buy</button></div>
+
+</div>
+</section>
+
+<!-- WATCHES -->
+<section>
+<h2>Wrist Watches</h2>
+<div class="products">
+
+<div class="product"><img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b"><h3>Luxury Watch</h3><button onclick="buyProduct('Luxury Watch')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30"><h3>Smart Watch</h3><button onclick="buyProduct('Smart Watch')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1539874754764-5a96559165b0"><h3>Gold Watch</h3><button onclick="buyProduct('Gold Watch')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1503602642458-232111445657"><h3>Silver Watch</h3><button onclick="buyProduct('Silver Watch')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30"><h3>Sport Watch</h3><button onclick="buyProduct('Sport Watch')">Buy</button></div>
+
+</div>
+</section>
+
+<!-- SHOES -->
+<section>
+<h2>Shoes</h2>
+<div class="products">
+
+<div class="product"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff"><h3>Sport Shoes</h3><button onclick="buyProduct('Sport Shoes')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1528701800489-20be3c8b22a7"><h3>Leather Shoes</h3><button onclick="buyProduct('Leather Shoes')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1600185365924-3fefb1f2f1d1"><h3>White Sneakers</h3><button onclick="buyProduct('White Sneakers')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f"><h3>Boots</h3><button onclick="buyProduct('Boots')">Buy</button></div>
+
+</div>
+</section>
+
+<!-- PHONES -->
+<section>
+<h2>Phones</h2>
+<div class="products">
+
+<div class="product"><img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"><h3>iPhone</h3><button onclick="buyProduct('iPhone')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8"><h3>Samsung</h3><button onclick="buyProduct('Samsung')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1512499617640-c2f999018b72"><h3>Huawei</h3><button onclick="buyProduct('Huawei')">Buy</button></div>
+<div class="product"><img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528"><h3>Android Phone</h3><button onclick="buyProduct('Android Phone')">Buy</button></div>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 Mohamed Hnach Store</p>
+</footer>
+
+</body>
+</html>
